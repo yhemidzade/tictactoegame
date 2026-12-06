@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: #1f12a9;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.container {
+    width: 350px;
+    text-align: center;
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+.header h2 {
+    font-size: 35px;
+}
+.x {
+    color: #31c3bd;
+}
+.o {
+    color: #f2b137;
+}
+.header p {
+    background-color: #1f3540;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    }
+.players {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+.player {
+    background-color: #1f3540;
+    color: white;
+    width: 50%;
+    padding: 15px;
+    border-radius: 10px;
+}
+.player h3 {
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+.player h2 {
+    font-size: 30px;
+}
+.game-board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-bottom: 20px;
+}
+.box {
+    background-color: #1f3540;
+    height: 100px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    font-weight: bold;
+    color: #31c3bd;
+    box-shadow: 0 5px #10212a;
+}
+.box:nth-child(3n) {
+    color: #f2b137;
+}
+.score {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+.score-box {
+    width: 30%;
+    padding: 12px;
+    border-radius: 8px;
+    color: #192a32;
+    background-color: #31c3bd;
+}
+.score-box:nth-child(2) {
+    background-color: #a8bfc9;
+}
+.score-box:nth-child(3) {
+    background-color: #f2b137;
+}
+.score-box h3 {
+    font-size: 11px;
+    margin-bottom: 5px;
+}
+.score-box p {
+    font-size: 22px;
+    font-weight: bold;
+}
+.restart {
+    width: 100%;
+    padding: 15px;
+    background-color: #f2b137;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.restart:hover {
+    background-color: #ffc860;
+}
